@@ -2,6 +2,12 @@
 
 A cleaned Mushenzhen architectural model packaged as an interactive Three.js and Edit3D project. The repository includes the viewer source, project configuration, a cleaned GLB asset, and a preview image.
 
+## Download the Model
+
+**[Download the cleaned GLB model — v1.0.0, 183.1 MB](https://github.com/superconcinnity/mushenzhen-model-viewer/releases/download/v1.0.0/mushenzhen-all-annotations-removed.glb)**
+
+The download is a direct release asset; Git and Git LFS are not required. See the [v1.0.0 release page](https://github.com/superconcinnity/mushenzhen-model-viewer/releases/tag/v1.0.0) for version notes.
+
 ![Cleaned model overview](docs/images/cleaned-overview.png)
 
 ## Cleanup Applied
